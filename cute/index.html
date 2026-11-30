@@ -224,7 +224,7 @@ layout: default
 				if(!first){
 					first = key;
 				}
-				HTML += '<LI CLASS="hyperlink" ONCLICK="showsection(' + "'" + key + "'" + ');"><A HREF="#">' + key + '</A></LI>';
+				HTML += '<LI CLASS="hyperlink" ONCLICK="return showsection(' + "'" + key + "'" + ');"><A HREF="#">' + key + '</A></LI>';
 				count++;
 			}
 		}
@@ -236,8 +236,10 @@ layout: default
 		}
 	}
 
-	function showsection(name){
-		window.location.hash = name;
+	function showsection(name){		
+		setTimeout(function(){//why does it make me do this? It's bubbling to the HREF="#" :/
+			window.location.hash = name;
+		}, 100);
 		var appBanners = document.getElementsByClassName('guide');
 		for (var i = 0; i < appBanners.length; i ++) {
 			appBanners[i].style.display = 'none';
@@ -248,6 +250,7 @@ layout: default
 		for (var i = 0; i < appBanners.length; i ++) {
 			appBanners[i].style.display = 'inline-block';
 		}
+		return false;
 	}
 
 	function generatesection(section = false){
