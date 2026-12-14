@@ -8707,6 +8707,7 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 	peripheralName: "Sculpt Touch Mouse",
 	systems: "PC",
 	cost: 0,
+	type: "mouse",
 	obtained: "2025-07-26",
 	description: `Wireless (via Bluetooth), takes 2xAA batteries, 2 face buttons, optical mouse sensor, clickable touchpad, rumble`,
 },{
