@@ -5346,7 +5346,8 @@ Both: Wireless via USB dongle. The keyboard and mouse both take 2xAA batteries e
 	specificVersion: "Black (not pictured)",
 	japanese: "セパレートコントローラ",
 },{
-	peripheral: "322",
+	peripheral: "322-A",
+	image: "322.jpg",
 	company: "Nintendo",
 	peripheralName: "Max",
 	systems: "NES",
@@ -5359,6 +5360,7 @@ Both: Wireless via USB dongle. The keyboard and mouse both take 2xAA batteries e
 	company: "Sony",
 	peripheralName: "JS-303T Joypad",
 	systems: "MSX",
+	section: "nintendo",
 	obtained: "2026-12-16",
 	cost: 80,
 	description: `A floating-disc dpad, 2 face buttons, 0 system buttons, 1 turbo toggle button`,
@@ -8002,7 +8004,8 @@ analog triggers, Bluetooth, built in battery, USB-C charging, microphone, mute b
 	cost: 35,
 	description: `12 buttons, connects via USB, an orb that can be pushed in 4 directions (up/down/left/right) and twisted slightly in 2 (clockwise/counter-clockwise)`,
 },{
-	peripheral: "493",
+	peripheral: "493-A",
+	image: "493.jpg",
 	peripheralName: "e-Swap",
 	games: "Racing games",
 	company: "Thrustmaster",
@@ -8361,7 +8364,8 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 	obtained: "2025-11-02",
 	description: "Takes 4xAAAs (not included), 3 buttons, speaker, touch sensor, rumble, backlit color LCD of a resolution of at least 128×128",
 },{
-	peripheral: "521",
+	peripheral: "521-A",
+	image: "521.jpg",
 	company: "GAIME",
 	games: "Time Crisis, Point Blank, Steel Gunner 1 & 2",
 	type: "gun",
@@ -8682,7 +8686,8 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 	description: `dpad, 1 clickable thumbstick, trackball, 4 face buttons, 2 system buttons, 6 triggers, 2 OS buttons, wired (via USB-C)
 	The trackball does not replace a right analog stick in software, but acts as a separate mouse connected at the same time`,
 },{
-	peripheral: "543",
+	peripheral: "543-A",
+	image: "543.jpg",
 	company: "RaceRoom",
 	peripheralName: "RR DC2 – Driving Controller",
 	systems: "PS3",
