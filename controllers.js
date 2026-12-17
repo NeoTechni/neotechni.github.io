@@ -5354,6 +5354,15 @@ Both: Wireless via USB dongle. The keyboard and mouse both take 2xAA batteries e
 	cost: 6,
 	description: "A floating-disc dpad, 2 face buttons, 2 system buttons, 2 turbo toggle buttons",
 },{
+	peripheral: "322-B",
+	attached: "322",
+	company: "Sony",
+	peripheralName: "JS-303T Joypad",
+	systems: "MSX",
+	obtained: "2026-12-16",
+	cost: 80,
+	description: `A floating-disc dpad, 2 face buttons, 0 system buttons, 1 turbo toggle button`,
+},{
 	peripheral: "323",
 	company: "Sony",
 	peripheralName: "Aim",
@@ -5400,7 +5409,6 @@ Both: Wireless via USB dongle. The keyboard and mouse both take 2xAA batteries e
 	systems: "PS2",
 	obtained: "2017-05-18",
 	cost: 0,
-	importOnly: true,
 	description: `Wireless (via USB dongle), dpad, 3 buttons, motion sensing`,
 	games: "RealPlay Golf",
 	importOnly: true,
@@ -8787,4 +8795,21 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 	obtained: "2026-10-31",
 	description: `stick: Force Feedback, 1 trigger, dpad, 3 buttons
 	base: indicator light, 4 face buttons, single-axis lever, plugs in via USB, built-in AC adapter that plugs into a wall outlet`,
+},{
+	peripheral: "553",
+	company: "Snowsky",
+	peripheralName: "Mage",
+	systems: "PC/AND",
+	cost: 50,
+	obtained: "2026-12-16",
+	description: `dpad, 2 face buttons, 2 USB-C ports (one for data, one for power), can act as a controller or a DAC for PC/phones`,
+},{
+	peripheral: "554",
+	company: "Pebble",
+	peripheralName: "Round 2",
+	systems: "AND/iOS",
+	type: "watch",
+	cost: 250,
+	obtained: "2026-12-16",
+	description: `1.3" 260x260 e-paper backlit touchscreen, 4 buttons, rumble, accelerometer, magnetometer, dual microphones, wireless (via Bluetooth), charges via a POGO pin dongle`,
 }];
