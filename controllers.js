@@ -8566,6 +8566,7 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 },{
 	peripheral: "531-B",
 	image: "531.jpg",
+	section: "playstation",
 	company: "Logitech",
 	peripheralName: "Wingman Force 3D",
 	systems: "PS2/PC",
@@ -8576,6 +8577,7 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 },{
 	peripheral: "531-C",
 	company: "Logitech",
+	section: "playstation",
 	peripheralName: "Wingman Strike Force 3D",
 	systems: "PS2/PC",
 	attached: "531",
