@@ -8455,8 +8455,13 @@ Third-party devices support: 6"~7" screen with DisplayPort over USB-C (Maximum d
 	peripheralName: "XBAND",
 	systems: "SNES",
 	cost: 100,
+	otherVersions: "Genesis",
+	games: `DOOM (1995 version), Ken Griffey Jr. Presents Major League Baseball, Killer Instinct, Kirby's Avalanche
+    Madden NFL 95, Madden NFL 96, Mortal Kombat II, Mortal Kombat 3, NBA Jam: Tournament Edition, NHL 95, NHL 96
+    Othello World (Japan only), Panel de Pon (Japan only), Puyo Puyo 2 Remix (Japan only), Super Famista 5 (Japan only)
+    Super Fire Pro Wrestling X Premium (Japan only), Super Mario Kart, Super Street Fighter II: The New Challengers, WeaponLord`,
 	obtained: "2026-01-17",
-	description: `A modem for the SNES`
+	description: `A modem passthrough cart for the SNES. Has a hidden snake maze game that can be accessed from the main six icon screen by pressing Down, Down, Left, Left, Right, B`
 },{
 	peripheral: "527",
 	company: "8BitMods",
